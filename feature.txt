@@ -1,0 +1,3 @@
+echo "This is my feature update." >> hello.txt
+echo "Learning Git branching." >> hello.txt
+echo "New changes on feature branch." >> hello.txt
